@@ -1,0 +1,16 @@
+name: monvero
+
+services:
+  web:
+    image: ghcr.io/haikal-cyber/monvero-fe:latest
+    container_name: monvero-web
+    restart: unless-stopped
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
+    # Set di server sesuai network yang dipakai api-web-1 (Caddy).
+    # Cek: docker inspect api-web-1 --format '{{json .NetworkSettings.Networks}}'
+    name: ${PROXY_NETWORK:-proxy}
