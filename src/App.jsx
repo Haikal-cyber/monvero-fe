@@ -592,7 +592,7 @@ function Footer() {
           ))}
         </div>
         <div className="flex flex-col items-start justify-between gap-4 border-t border-rule pt-5 sm:flex-row sm:items-center">
-          <span className="text-caption text-muted-gray">© 2026 Monvero. All rights reserved.</span>
+          <span className="text-caption text-muted-gray">© 2025 Monvero. All rights reserved.</span>
           <span className="text-caption font-medium uppercase tracking-[0.08em] text-muted-gray">
             Momentum · Versatility · Orchestration
           </span>
